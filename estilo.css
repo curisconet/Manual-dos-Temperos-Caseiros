@@ -41,10 +41,9 @@ li:before{content:"✓";flex:none;text-align:center;color:white;background:#566b
 .colecao{display:flex;justify-content:center;flex-wrap:wrap;row-gap:46px}
 .colecao article{width:30%;min-width:260px}
 .colecao h3{font-size:23px}
-.capa{display:flex;flex-direction:column;width:170px;height:232px;margin:0 auto 24px;background:var(--creme);color:var(--verde);border-radius:3px 7px 7px 3px;overflow:hidden;box-shadow:-4px 3px #ded4c3,-6px 4px #bba98e,-10px 15px 20px #121b0c66;transform:rotate(-4deg)}
-.capa b{margin:auto;padding:5px 8px;font:bold 18px/1.08 Georgia}
-.capa img{height:52%;object-fit:cover;border-top:3px solid var(--ouro)}
-.colecao article:nth-child(even) .capa{color:var(--cor);transform:rotate(4deg)}
+.capa,.kit{height:auto;object-fit:contain}
+.capa{width:min(220px,80%);margin:0 auto 20px;filter:drop-shadow(0 10px 10px #101a0c55)}
+.kit{width:min(100%,360px);margin:0 auto 18px}
 .passos span{display:block;width:58px;margin:0 auto 20px;border-radius:100%;font:bold 30px/58px Georgia;color:white;background:var(--verde)}
 .oferta{grid-template-columns:1fr 1fr;align-items:center;max-width:960px;margin:54px auto 0;text-align:center}
 .oferta article{border-radius:20px;background:white;padding:38px 28px;border:1px solid #dcd7cb;position:relative}
