@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 216" role="img" aria-label="Garantia de 7 dias">
+<defs>
+<linearGradient id="gold" x2="1" y2="1"><stop stop-color="#b47717"/><stop offset=".32" stop-color="#ffda7a"/><stop offset=".7" stop-color="#dfa135"/><stop offset="1" stop-color="#ffdf92"/></linearGradient>
+<path id="arco" d="M36 103a64 64 0 0 1 128 0"/>
+</defs>
+<path fill="#264228" d="M48 136l-26 70 36-13 19 22 23-62 23 62 19-22 36 13-26-70"/>
+<path fill="url(#gold)" d="M42 166l-11 30 29-10 15 18 12-34zm116 0 11 30-29-10-15 18-12-34z"/>
+<circle cx="100" cy="97" r="91" fill="url(#gold)" stroke="url(#gold)" stroke-width="10" stroke-dasharray="4.65 10.4" stroke-linecap="round"/>
+<circle cx="100" cy="97" r="85" fill="#294327"/>
+<circle cx="100" cy="97" r="79" fill="none" stroke="#ffda83" stroke-width="1.5"/>
+<g text-anchor="middle" font-family="Arial,sans-serif" font-weight="bold" fill="#ffdf92">
+<text font-size="17" letter-spacing="2"><textPath href="#arco" startOffset="50%">GARANTIA</textPath></text>
+<text x="100" y="116" font-size="79" font-family="Georgia,serif" fill="#fff9ed">7</text>
+<text x="102" y="143" letter-spacing="4" font-size="21">DIAS</text>
+<path d="M92 155l6 6 11-12" fill="none" stroke="#ffda83" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+</g></svg>
