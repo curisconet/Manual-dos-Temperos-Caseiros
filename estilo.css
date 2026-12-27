@@ -83,7 +83,7 @@ h2{font-size:31px}
 .colecao article{width:100%}
 .oferta article{padding:34px 16px 26px}
 .cta{padding:17px 10px;gap:6px}
-.acao span[aria-hidden]{display:none}
+.acao span[aria-hidden]{font-size:23px}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 
