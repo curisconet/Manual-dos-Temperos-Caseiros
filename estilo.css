@@ -2,7 +2,7 @@
 :root{--verde:#304827;--cor:#b53d16;--creme:#fff9ed;--ouro:#f5b63f}
 body{margin:0;color:#28261f;font:18px/1.52 Arial,sans-serif;background:#fffefa}
 header,footer{display:flex;justify-content:center;text-align:center;align-items:center;gap:12px;background:var(--verde);color:white;padding:13px 16px;font-weight:bold;letter-spacing:1.1px;line-height:1.35}
-header svg{width:31px;fill:var(--ouro);stroke:var(--ouro);stroke-width:1.6}
+
 .wrap{width:min(1160px,90%);margin:auto;padding:76px 0;text-align:center}
 h1,h2,h3{font:bold 42px/1.12 Georgia,serif;color:var(--verde);margin:0;text-wrap:balance;letter-spacing:-.025em}
 h1{font-size:clamp(42px,4vw,56px);line-height:1.06;text-wrap:pretty}
@@ -23,14 +23,11 @@ li{display:flex;gap:11px;align-items:baseline}
 li:before{content:"✓";flex:none;text-align:center;color:white;background:#566b32;width:22px;font:bold 16px/22px Arial;border-radius:50%}
 .acao{max-width:445px;text-align:center;color:var(--verde);font-size:21px}
 .acao strong span{font:bold 32px Georgia}
-.cta,dialog button{font:bold 18px/1.35 Arial;color:white;border:0;background:var(--cor);border-radius:12px;display:flex;justify-content:center;align-items:center;gap:14px;width:100%;padding:19px 14px;text-decoration:none;margin-top:12px;box-shadow:0 4px #812706,0 9px 18px #81320e26;cursor:pointer;text-wrap:balance}
+.cta{font:bold 18px/1.35 Arial;color:white;border:0;background:var(--cor);border-radius:12px;display:flex;justify-content:center;align-items:center;gap:14px;width:100%;padding:19px 14px;text-decoration:none;margin-top:12px;box-shadow:0 4px #812706,0 9px 18px #81320e26;cursor:pointer;text-wrap:balance}
 .cta span{font-size:26px;line-height:1}
 .cta:hover{background:#932f0f}
 :focus-visible{outline:4px solid #1472b5;outline-offset:5px}
-.beneficio,.demo{background:#f3ecdc}
-.dupla{display:grid;grid-template-columns:42% 1fr;align-items:center;text-align:left;gap:6%;max-width:1020px;padding:58px 0}
-.dupla img{aspect-ratio:1.35;object-fit:cover;border-radius:20px}
-.dupla p{font-size:20px}
+.demo{background:#f3ecdc}
 .grid,.oferta,.colecao{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}
 .conteudo{text-align:left}
 .conteudo img{aspect-ratio:1.85;object-fit:cover;border-radius:15px;margin-bottom:22px}
@@ -61,12 +58,6 @@ summary{display:flex;justify-content:space-between;gap:12px;cursor:pointer;color
 summary::-webkit-details-marker{display:none}
 summary:after{content:"+";font-size:26px;line-height:1}
 details[open] summary:after{content:"−"}
-.amostras{display:flex;overflow:auto;scroll-snap-type:x mandatory;gap:18px;margin-top:24px}
-.amostras button{flex:1 0 30%;border:none;padding:0;scroll-snap-align:start;cursor:zoom-in}
-dialog{width:min(100%,850px);padding:0;border:none}
-dialog::backdrop{background:#171c13cc}
-dialog form{position:sticky;top:0}
-dialog button{margin:0 0 0 auto;width:auto;padding:12px}
 @media(max-width:900px){
 .hero .wrap{display:block;text-align:center;max-width:620px;padding:35px 0 46px}
 .hero{background:var(--creme)}
@@ -75,21 +66,18 @@ dialog button{margin:0 0 0 auto;width:auto;padding:12px}
 .produto{width:min(100%,460px);margin:22px auto;aspect-ratio:1.24;background:url(assets/temperos.webp) center/cover;border-radius:18px}
 .livro{width:47%;left:18%;top:8%}
 .celular{padding-top:4%;width:27%;right:14%;bottom:6%;border-width:5px}
-.grid,.dupla,.oferta{grid-template-columns:1fr;gap:36px;max-width:540px;margin-inline:auto}
-.dupla{text-align:center;gap:24px}
+.grid,.oferta{grid-template-columns:1fr;gap:36px;max-width:540px;margin-inline:auto}
+
 .conteudo h3{text-align:center}
 .oferta{gap:48px}
-.amostras button{flex-basis:100%}
+
 }
 @media(max-width:600px){
-header{letter-spacing:0;font-size:18px;padding:11px 6px}
-header svg{display:none}
-header span{max-width:330px;text-wrap:balance}
 .wrap{padding:46px 0}
 h1{font-size:clamp(30px,8vw,39px);line-height:1.1;text-wrap:balance}
 h2{font-size:31px}
 .hero .wrap{padding-top:26px}
-.hero p,.dupla p,summary{font-size:18px}
+.hero p,summary{font-size:18px}
 .hero p{margin-top:14px}
 .grid,.colecao{margin-top:30px}
 .colecao article{width:100%}
@@ -98,3 +86,37 @@ h2{font-size:31px}
 .acao span[aria-hidden]{display:none}
 }
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+header{background:linear-gradient(105deg,#263f21,#50612b);letter-spacing:0;padding:11px 8px;gap:8px}
+header svg{flex:none}
+header time{white-space:nowrap;color:#ffe1a0}
+header time:not(:empty)::before{content:" • "}
+@media(max-width:380px){header time{display:block}header time:not(:empty)::before{content:none}}
+.demo{background:#eff1e4}
+.demo .wrap{padding:44px 0 32px}
+.demo h2:after{content:"";display:block;margin:15px auto;width:64px;height:4px;border-radius:3px;background:var(--ouro)}
+.galeria{width:min(100%,404px);margin:24px auto 0;position:relative}
+.amostras{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;border-radius:12px;box-shadow:0 6px 22px #24311826}
+.amostras::-webkit-scrollbar{display:none}
+.amostras button{padding:0;border:0;flex:0 0 100%;min-width:0;scroll-snap-align:start;scroll-snap-stop:always;cursor:zoom-in;background:var(--creme)}
+.amostras button:focus-visible{outline-offset:-5px}
+.amostras img{height:auto}
+.controles,.pontos,dialog form{display:flex;align-items:center;justify-content:center}
+.controles{margin-top:14px;gap:8px}
+.controles button,dialog button{border:none;cursor:pointer;background:var(--verde);color:white;border-radius:50%;width:48px;height:48px;font:36px/1 Arial;padding:0 0 5px}
+.pontos button{background:none;width:clamp(30px,9vw,44px);padding:0}
+.pontos button:before{content:"";display:block;margin:auto;background:#899177;width:11px;height:11px;border-radius:50%}
+.pontos [aria-current=true]:before{background:var(--cor);width:16px;height:16px}
+.leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(min-width:650px){
+.anterior,.proxima{position:absolute;top:44%}
+.anterior{left:-70px}.proxima{right:-70px}
+}
+dialog{padding:0;border:0;width:min(100%,760px);max-width:100%;max-height:100dvh;background:var(--creme);border-radius:12px}
+dialog::backdrop{background:#14210fdb}
+body:has(dialog[open]){overflow:hidden}
+dialog form{padding:6px 12px;justify-content:space-between}
+dialog button{font:bold 18px Arial;width:auto;border-radius:10px;padding:0 14px}
+.leitura{max-height:calc(100dvh - 60px);overflow:auto;overscroll-behavior:contain}
+.leitura img{cursor:zoom-in}
+.leitura.grande img{width:180%;cursor:zoom-out}
