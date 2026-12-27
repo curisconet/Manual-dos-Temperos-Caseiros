@@ -120,3 +120,9 @@ dialog button{font:bold 18px Arial;width:auto;border-radius:10px;padding:0 14px}
 .leitura{max-height:calc(100dvh - 60px);overflow:auto;overscroll-behavior:contain}
 .leitura img{cursor:zoom-in}
 .leitura.grande img{width:180%;cursor:zoom-out}
+
+.garantia{text-align:center;background:#eff1e4;padding:40px 5% 46px}
+.garantia img{width:156px;height:auto;margin:0 auto 16px;filter:drop-shadow(0 5px 5px #30482722)}
+.garantia p{max-width:560px;margin:14px auto 0}
+.premium li b{color:var(--verde);white-space:nowrap}
+#faq{scroll-margin-top:24px}
