@@ -1,13 +1,3 @@
-// Preencher somente com URLs verificadas dos respectivos pacotes.
-const checkout = { basico: '', premium: '' };
-for (const botao of document.querySelectorAll('[data-plano]')) {
-  const destino = checkout[botao.dataset.plano];
-  if (destino.startsWith('https://')) {
-    botao.disabled = false;
-    botao.onclick = () => location.assign(destino);
-  }
-}
-
 const relogio = document.querySelector('header time');
 const calendario = new Intl.DateTimeFormat('pt-BR', {timeZone:'America/Sao_Paulo',day:'2-digit',month:'2-digit',year:'numeric'});
 function atualizarData() {
