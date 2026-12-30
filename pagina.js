@@ -7,8 +7,11 @@ function atualizarData() {
     relogio.dateTime = hoje.split('/').reverse().join('-');
   }
 }
-atualizarData();
-setInterval(atualizarData, 1000);
+function agendarData() {
+  atualizarData();
+  setTimeout(agendarData, 60000 - Date.now() % 60000);
+}
+agendarData();
 document.addEventListener('visibilitychange', atualizarData);
 window.addEventListener('pageshow', atualizarData);
 
@@ -21,14 +24,24 @@ const pontos = document.querySelector('.pontos');
 const leitor = document.querySelector('.leitor');
 let atual = -1;
 
+// Só requisita as outras prévias quando o visitante chega ao carrossel.
+function carregarPrevia(i) {
+  const foto = paginas[i]?.firstElementChild;
+  if (!foto?.dataset.src) return;
+  foto.src = foto.dataset.src;
+  delete foto.dataset.src;
+}
 function mostrar(i) {
   const destino = (i + paginas.length) % paginas.length;
+  carregarPrevia(destino);
   trilho.scrollTo({left:destino * trilho.clientWidth, behavior:matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
 }
 function marcar() {
   const i = Math.round(trilho.scrollLeft / trilho.clientWidth);
   if (i === atual || !paginas[i]) return;
   atual = i;
+  carregarPrevia(i);
+  if (i > 0) carregarPrevia(i+1);
   paginas.forEach((pagina, n) => {
     pontos.children[n].setAttribute('aria-current',String(n === i));
     pagina.tabIndex = n === i ? 0 : -1;
@@ -48,7 +61,7 @@ paginas.forEach((pagina,i) => {
   pontos.append(ponto);
   pagina.onclick = () => {
     const imagem = leitura.querySelector('img');
-    imagem.src = foto.src;
+    imagem.src = foto.dataset.original;
     imagem.alt = foto.alt;
     modal.showModal();
     ampliar(false);
@@ -66,6 +79,17 @@ document.querySelector('.galeria').onkeydown = e => {
   if (trilho.contains(e.target)) paginas[destino].focus({preventScroll:true});
   mostrar(destino);
 };
-trilho.addEventListener('scroll',marcar);
+if ('IntersectionObserver' in window) {
+  const observador = new IntersectionObserver(([entrada]) => {
+    if (entrada.isIntersecting) {
+      carregarPrevia(1);
+      observador.disconnect();
+    }
+  }, {rootMargin:'100px'});
+  observador.observe(trilho);
+} else {
+  paginas.forEach((_, i) => carregarPrevia(i));
+}
+trilho.addEventListener('scroll',marcar, {passive:true});
 window.addEventListener('resize',marcar);
 marcar();

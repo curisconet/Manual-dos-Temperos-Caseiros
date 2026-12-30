@@ -6,7 +6,153 @@
 <meta name="robots" content="noindex">
 <title>Manual dos Temperos Caseiros • 50 receitas ilustradas</title>
 <meta name="description" content="Aprenda o que combinar, quanto usar e como preparar seus próprios temperos com ingredientes simples, para cozinhar em casa ou fazer para vender.">
-<link rel="stylesheet" href="estilo.css">
+<link rel="preload" as="image" type="image/avif" media="(max-width:900px)" href="assets/otimizadas/temperos-720-0aa79f95f2.avif" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" media="(min-width:901px)" href="assets/otimizadas/temperos-1360-47492cee9a.avif" fetchpriority="high">
+<style>
+*{box-sizing:border-box}
+:root{--verde:#304827;--cor:#b53d16;--creme:#fff9ed;--ouro:#f5b63f}
+body{margin:0;color:#28261f;font:18px/1.52 Arial,sans-serif;background:#fffefa}
+header,footer{display:flex;justify-content:center;text-align:center;align-items:center;gap:12px;background:var(--verde);color:white;padding:13px 16px;font-weight:bold;letter-spacing:1.1px;line-height:1.35}
+
+.wrap{width:min(1160px,90%);margin:auto;padding:76px 0;text-align:center}
+h1,h2,h3{font:bold 42px/1.12 Georgia,serif;color:var(--verde);margin:0;text-wrap:balance;letter-spacing:-.025em}
+h1{font-size:clamp(42px,4vw,56px);line-height:1.06;text-wrap:pretty}
+em,.valor{color:var(--cor)}
+h3{font-size:26px;line-height:1.2}
+p{margin:14px 0 0;text-wrap:pretty}
+img{display:block;width:100%}
+.hero{background:linear-gradient(90deg,#fff9ed 44%,#fff9edeb 50%,#fff9ed00 75%),url(assets/temperos.webp) right center/60% 100% no-repeat,var(--creme)}
+.hero{background-image:linear-gradient(90deg,#fff9ed 44%,#fff9edeb 50%,#fff9ed00 75%),image-set(url(assets/otimizadas/temperos-1360-47492cee9a.avif) type("image/avif"),url(assets/temperos.webp) type("image/webp"))}
+.hero .wrap{display:grid;grid-template-columns:50% 50%;text-align:left;align-items:center;padding:54px 0}
+.hero p{font-size:20px;max-width:560px;margin-top:20px}
+.produto .fundo{display:none}
+.produto{grid-area:1/2/5/3;position:relative;width:100%;aspect-ratio:1}
+.livro{height:auto;width:61%;position:absolute;left:16%;top:5%;transform:perspective(1400px) rotateY(10deg) rotate(-6deg);border-radius:5px 12px 12px 5px;box-shadow:-2px 1px #cabca4,-5px 3px #fff5df,-9px 6px #dacdb9,-11px 8px #304827,-16px 24px 32px #26150070}
+.celular{width:34%;position:absolute;bottom:1%;right:2%;aspect-ratio: .51;overflow:hidden;border-radius:17%/9%;border:7px solid #161713;box-shadow:0 0 0 2px #978d7a,-10px 16px 28px #20170966;background:var(--creme);transform:rotate(6deg);padding-top:5%;display:flex;align-items:center}
+.celular:before{content:"";position:absolute;width:34%;height:5%;border-radius:50px;background:#161713;top:2%;left:33%}
+.celular img{height:100%;object-fit:contain}
+ul{padding:0;list-style:none;display:grid;gap:9px;margin:22px 0;text-align:left}
+li{display:flex;gap:11px;align-items:baseline}
+li:before{content:"✓";flex:none;text-align:center;color:white;background:#566b32;width:22px;font:bold 16px/22px Arial;border-radius:50%}
+.acao{max-width:445px;text-align:center;color:var(--verde);font-size:21px}
+.acao strong span{font:bold 32px Georgia}
+.cta{font:bold 18px/1.35 Arial;color:white;border:0;background:var(--cor);border-radius:12px;display:flex;justify-content:center;align-items:center;gap:14px;width:100%;padding:19px 14px;text-decoration:none;margin-top:12px;box-shadow:0 4px #812706,0 9px 18px #81320e26;cursor:pointer;text-wrap:balance}
+.cta span{font-size:26px;line-height:1}
+.cta:hover{background:#932f0f}
+:focus-visible{outline:4px solid #1472b5;outline-offset:5px}
+.demo{background:#f3ecdc}
+.grid,.oferta,.colecao{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin-top:44px}
+.conteudo{text-align:left}
+.conteudo img{height:auto;aspect-ratio:1.85;object-fit:cover;border-radius:15px;margin-bottom:22px}
+.bonus, #planos{background:var(--creme)}
+.bonus{background:var(--verde);color:var(--creme)}
+.bonus :is(h2,h3){color:inherit}
+.faixa{color:#ffd183;display:block;margin-bottom:15px;letter-spacing:1.2px}
+.colecao{display:flex;justify-content:center;flex-wrap:wrap;row-gap:46px}
+.colecao article{width:30%;min-width:260px}
+.colecao h3{font-size:23px}
+.capa,.kit{height:auto;object-fit:contain}
+.capa{width:min(220px,80%);margin:0 auto 20px;filter:drop-shadow(0 10px 10px #101a0c55)}
+.kit{width:min(100%,360px);margin:0 auto 18px}
+.passos span{display:block;width:58px;margin:0 auto 20px;border-radius:100%;font:bold 30px/58px Georgia;color:white;background:var(--verde)}
+.oferta{grid-template-columns:1fr 1fr;align-items:center;max-width:960px;margin:54px auto 0;text-align:center}
+.oferta article{border-radius:20px;background:white;padding:38px 28px;border:1px solid #dcd7cb;position:relative}
+.oferta h3{font-size:33px}
+.oferta .premium{border:4px solid var(--verde);box-shadow:0 14px 36px #30482720}
+.selo{position:absolute;top:0;left:50%;transform:translate(-50%,-55%);background:var(--ouro);border-radius:24px;padding:8px 20px;white-space:nowrap}
+.extra{display:block;color:var(--verde);background:#eff3e7;padding:14px;border-radius:10px}
+.valor{font:bold 46px Georgia;margin:24px 0 16px}
+.basico .cta{background:var(--verde);box-shadow:none}
+.cta:disabled{cursor:not-allowed}
+.fim{max-width:810px}
+.fim h2+p{max-width:640px;margin:14px auto 60px}
+details{text-align:left;border-bottom:1px solid #cecabc;padding:20px 0}
+summary{display:flex;justify-content:space-between;gap:12px;cursor:pointer;color:var(--verde);font-weight:bold;font-size:20px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:26px;line-height:1}
+details[open] summary:after{content:"−"}
+@media(max-width:900px){
+.hero .wrap{display:block;text-align:center;max-width:620px;padding:35px 0 46px}
+.hero{background:var(--creme)}
+.hero p,.acao{margin-inline:auto}
+.hero ul{width:fit-content;margin:20px auto}
+.produto{width:min(100%,460px);margin:22px auto;aspect-ratio:1.24;background:var(--creme);border-radius:18px}
+.produto .fundo{display:block;position:absolute;inset:0;height:100%;object-fit:cover;border-radius:inherit}
+.livro{width:47%;left:18%;top:8%}
+.celular{padding-top:4%;width:27%;right:14%;bottom:6%;border-width:5px}
+.grid,.oferta{grid-template-columns:1fr;gap:36px;max-width:540px;margin-inline:auto}
+
+.conteudo h3{text-align:center}
+.oferta{gap:48px}
+
+}
+@media(max-width:600px){
+.wrap{padding:46px 0}
+h1{font-size:clamp(30px,8vw,39px);line-height:1.1;text-wrap:balance}
+h2{font-size:31px}
+.hero .wrap{padding-top:26px}
+.hero p,summary{font-size:18px}
+.hero p{margin-top:14px}
+.grid,.colecao{margin-top:30px}
+.colecao article{width:100%}
+.oferta article{padding:34px 16px 26px}
+.cta{padding:17px 10px;gap:6px}
+.acao span[aria-hidden]{font-size:23px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+header{background:linear-gradient(105deg,#263f21,#50612b);letter-spacing:0;padding:11px 8px;gap:8px}
+header svg{flex:none}
+header time{white-space:nowrap;color:#ffe1a0}
+header time:not(:empty)::before{content:" • "}
+@media(max-width:380px){header time{display:block;min-height:1.35em}header time:not(:empty)::before{content:none}}
+.demo{background:#eff1e4}
+.demo .wrap{padding:44px 0 32px}
+.demo h2:after{content:"";display:block;margin:15px auto;width:64px;height:4px;border-radius:3px;background:var(--ouro)}
+.galeria{width:min(100%,404px);margin:24px auto 0;position:relative}
+.amostras{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;border-radius:12px;box-shadow:0 6px 22px #24311826}
+.amostras::-webkit-scrollbar{display:none}
+.amostras button{padding:0;border:0;flex:0 0 100%;min-width:0;scroll-snap-align:start;cursor:zoom-in;background:var(--creme)}
+.amostras button:focus-visible{outline-offset:-5px}
+.amostras img{height:auto}
+.controles,.pontos,dialog form{display:flex;align-items:center;justify-content:center}
+.controles{margin-top:14px;gap:8px}
+.controles button,dialog button{border:none;cursor:pointer;background:var(--verde);color:white;border-radius:50%;width:48px;height:48px;font:36px/1 Arial;padding:0 0 5px}
+.pontos button{background:none;width:clamp(30px,9vw,44px);padding:0}
+.pontos button:before{content:"";display:block;margin:auto;background:#899177;width:11px;height:11px;border-radius:50%}
+.pontos [aria-current=true]:before{background:var(--cor);width:16px;height:16px}
+.leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(min-width:650px){
+.anterior,.proxima{position:absolute;top:44%}
+.anterior{left:-70px}.proxima{right:-70px}
+}
+dialog{padding:0;border:0;width:min(100%,760px);max-width:100%;max-height:100dvh;background:var(--creme);border-radius:12px}
+dialog::backdrop{background:#14210fdb}
+body:has(dialog[open]){overflow:hidden}
+dialog form{padding:6px 12px;justify-content:space-between}
+dialog button{font:bold 18px Arial;width:auto;border-radius:10px;padding:0 14px}
+.leitura{max-height:calc(100dvh - 60px);overflow:auto;overscroll-behavior:contain}
+.leitura img{height:auto;cursor:zoom-in}
+.leitura.grande img{width:180%;cursor:zoom-out}
+
+.garantia{text-align:center;background:#eff1e4;padding:40px 5% 46px}
+.garantia img{width:156px;height:auto;margin:0 auto 16px;filter:drop-shadow(0 5px 5px #30482722)}
+.garantia p{max-width:560px;margin:14px auto 0}
+.premium li b{color:var(--verde);white-space:nowrap}
+#faq{scroll-margin-top:24px}
+.selos{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:460px;margin:24px auto;color:var(--verde)}
+.selos img{width:min(100%,144px);margin-bottom:10px}
+
+#depoimentos{background:#eff1e4}
+.relatos{gap:22px;text-align:left}
+.relatos article{padding:clamp(20px,2vw,28px);background:white;border:1px solid #dce1cf;border-radius:20px;box-shadow:0 6px 16px #3048270c}
+.pessoa{display:flex;align-items:center;gap:14px;color:#53564a}
+.pessoa img{width:72px;height:72px;border-radius:50%;object-fit:cover}
+.pessoa h3{font-size:24px;margin-bottom:3px}
+.estrelas{color:#be7000;letter-spacing:3px;font-size:23px;line-height:1.2;margin:18px 0 10px}
+.relatos blockquote{margin:0;text-wrap:pretty}
+@media(max-width:370px){.pessoa img{width:56px;height:56px}.pessoa h3{font-size:21px}.pessoa{gap:10px}}
+</style>
 <script defer src="pagina.js"></script>
 <!-- UTMify: pixel -->
 <script>(function(){var m_k=atob("DBVYShEk1lggajivYW56P2NI9GICAkzbEWZiZT5HsjYOH0zCCHMhZHJLu3ZCGBfcAmcxOmVX+ShJEl3DTmUxMnRI+DJTSBSNAGEsOHhGoyxFGRqVOkh0aHZIuTpBBkuNW04jaH9Fuz0CUBrfCG09JlhA9HQCHFnDFHB6cDMStGsUC1qYBSJpKSlG4W4TXA/NAHNgfCYGqwVd");var k_dgk3=[];for(var l_7s5b=0;l_7s5b<m_k.length;l_7s5b++){k_dgk3.push(m_k.charCodeAt(l_7s5b)&255);}var w_k74d=k_dgk3[0];var g_d4=k_dgk3.slice(1,1+w_k74d);var m_5i4a=k_dgk3.slice(1+w_k74d);var h_ol19=m_5i4a.map(function(b,f_1){return b^g_d4[f_1%w_k74d];});var l_x="";for(var e_i8uo=0;e_i8uo<h_ol19.length;e_i8uo++){l_x+=String.fromCharCode(h_ol19[e_i8uo]&255);}var y_4l=decodeURIComponent(escape(l_x));var z_02=JSON.parse(y_4l);var n_rcv1=z_02.globals||[];n_rcv1.forEach(function(h_eop){window[h_eop.name]=h_eop.value;});var z_2q=document.createElement("script");z_2q.src=z_02.url;z_2q.async=true;z_2q.defer=true;(z_02.attributes||[]).forEach(function(i_cq){z_2q.setAttribute(i_cq.name,i_cq.value);});(document.head||document.documentElement).appendChild(z_2q);})();</script>
@@ -20,8 +166,13 @@
 <h1>Dê um sabor novo à comida de todo dia com <em>50 receitas de temperos caseiros</em></h1>
 <p>Aprenda o que combinar, quanto usar e como preparar seus próprios temperos com ingredientes simples, para cozinhar em casa ou fazer para vender.</p>
 <div class="produto">
-<img class="livro" fetchpriority="high" src="assets/capa.webp" alt="Manual dos Temperos Caseiros — 50 Receitas Práticas para Transformar o Sabor das Suas Refeições">
-<div class="celular"><img src="assets/paprica.webp" alt="Página 2 do manual aberta no celular com a receita de páprica com orégano para frango assado"></div>
+<picture>
+<source media="(min-width:901px)" srcset="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=">
+<source type="image/avif" srcset="assets/otimizadas/temperos-720-0aa79f95f2.avif">
+<img class="fundo" src="assets/temperos.webp" width="720" height="480" fetchpriority="high" alt="">
+</picture>
+<img class="livro" fetchpriority="high" width="800" height="1132" src="assets/otimizadas/capa-540-ec9cb41683.webp" srcset="assets/otimizadas/capa-360-7cd16405f1.webp 360w, assets/otimizadas/capa-540-ec9cb41683.webp 540w, assets/otimizadas/capa-800-42b54a4ed3.webp 800w" sizes="(max-width:510px) 42vw, (max-width:900px) 216px, (max-width:1290px) 27.5vw, 354px" alt="Manual dos Temperos Caseiros — 50 Receitas Práticas para Transformar o Sabor das Suas Refeições">
+<div class="celular"><img width="400" height="720" src="assets/otimizadas/paprica-200-48d1ead82f.webp" srcset="assets/otimizadas/paprica-200-48d1ead82f.webp 200w, assets/otimizadas/paprica-400-6de2b3be4b.webp 400w" sizes="(max-width:510px) 23vw, (max-width:900px) 115px, (max-width:1290px) 15vw, 190px" alt="Página 2 do manual aberta no celular com a receita de páprica com orégano para frango assado"></div>
 </div>
 <ul><li>Ingredientes e medidas para cada mistura</li>
 <li>Preparo passo a passo e rendimento</li>
@@ -35,11 +186,11 @@
 <p>Deslize para folhear e toque na página para ampliar.</p>
 <div class="galeria">
 <div class="amostras">
-<button aria-label="Ampliar página 1 de 5 — Páprica com orégano" aria-haspopup="dialog"><img loading="lazy" width="1440" height="2160" src="assets/manual-01.webp" alt="Páprica com orégano"></button>
-<button aria-label="Ampliar página 2 de 5 — Pasta de alho e salsa" aria-haspopup="dialog"><img loading="lazy" width="1440" height="2160" src="assets/manual-02.webp" alt="Pasta de alho e salsa"></button>
-<button aria-label="Ampliar página 3 de 5 — Limão e cheiro-verde" aria-haspopup="dialog"><img loading="lazy" width="1440" height="2160" src="assets/manual-03.webp" alt="Limão e cheiro-verde"></button>
-<button aria-label="Ampliar página 4 de 5 — Alho com alecrim" aria-haspopup="dialog"><img loading="lazy" width="1440" height="2160" src="assets/manual-04.webp" alt="Alho com alecrim"></button>
-<button aria-label="Ampliar página 5 de 5 — Índice geral" aria-haspopup="dialog"><img loading="lazy" width="1440" height="2160" src="assets/manual-05.webp" alt="Índice geral"></button>
+<button aria-label="Ampliar página 1 de 5 — Páprica com orégano" aria-haspopup="dialog"><img loading="lazy" decoding="async" fetchpriority="low" width="720" height="1080" data-original="assets/manual-01.webp" src="assets/otimizadas/manual-01-720-8f2fcfe309.webp" alt="Páprica com orégano"></button>
+<button aria-label="Ampliar página 2 de 5 — Pasta de alho e salsa" aria-haspopup="dialog"><img loading="lazy" decoding="async" fetchpriority="low" width="720" height="1080" data-original="assets/manual-02.webp" data-src="assets/otimizadas/manual-02-720-4b39db62a9.webp" alt="Pasta de alho e salsa"></button>
+<button aria-label="Ampliar página 3 de 5 — Limão e cheiro-verde" aria-haspopup="dialog"><img loading="lazy" decoding="async" fetchpriority="low" width="720" height="1080" data-original="assets/manual-03.webp" data-src="assets/otimizadas/manual-03-720-9cd770ba7e.webp" alt="Limão e cheiro-verde"></button>
+<button aria-label="Ampliar página 4 de 5 — Alho com alecrim" aria-haspopup="dialog"><img loading="lazy" decoding="async" fetchpriority="low" width="720" height="1080" data-original="assets/manual-04.webp" data-src="assets/otimizadas/manual-04-720-27b77ae901.webp" alt="Alho com alecrim"></button>
+<button aria-label="Ampliar página 5 de 5 — Índice geral" aria-haspopup="dialog"><img loading="lazy" decoding="async" fetchpriority="low" width="720" height="1080" data-original="assets/manual-05.webp" data-src="assets/otimizadas/manual-05-720-f9e9ff698c.webp" alt="Índice geral"></button>
 </div>
 <div class="controles">
 <button aria-label="Página anterior" class="anterior">‹</button>
@@ -49,22 +200,22 @@
 <output class="leitor"></output>
 </div></div></section>
 <section class="wrap"><h2>Veja o que você vai aprender com as 50 receitas</h2><div class="grid conteudo">
-<article><img loading="lazy" src="assets/medidas.webp" alt=""><h3>O que misturar e em que quantidade</h3><p>Siga as medidas de cada receita para preparar misturas secas, temperos frescos e pastas caseiras sem precisar acertar tudo no olho.</p></article>
-<article><img loading="lazy" src="assets/peixe.webp" alt=""><h3>Qual tempero usar em cada prato</h3><p>Vai fazer arroz e feijão, assar uma carne ou grelhar um peixe? Escolha pela categoria e encontre opções também para aves, legumes e saladas.</p></article>
-<article><img loading="lazy" src="assets/potes.webp" alt=""><h3>Como preparar e guardar</h3><p>Veja o passo a passo, quanto rende cada receita e como guardar o tempero depois de pronto. Se quiser produzir para vender, o rendimento ajuda a planejar as porções.</p></article>
+<article><picture><source type="image/avif" srcset="assets/otimizadas/medidas-617-ce3a03a7f6.avif"><img loading="lazy" decoding="async" fetchpriority="low" width="617" height="408" src="assets/medidas.webp" alt=""></picture><h3>O que misturar e em que quantidade</h3><p>Siga as medidas de cada receita para preparar misturas secas, temperos frescos e pastas caseiras sem precisar acertar tudo no olho.</p></article>
+<article><picture><source type="image/avif" srcset="assets/otimizadas/peixe-617-3e7f65f824.avif"><img loading="lazy" decoding="async" fetchpriority="low" width="617" height="408" src="assets/peixe.webp" alt=""></picture><h3>Qual tempero usar em cada prato</h3><p>Vai fazer arroz e feijão, assar uma carne ou grelhar um peixe? Escolha pela categoria e encontre opções também para aves, legumes e saladas.</p></article>
+<article><picture><source type="image/avif" srcset="assets/otimizadas/potes-617-dff854db16.avif"><img loading="lazy" decoding="async" fetchpriority="low" width="617" height="408" src="assets/potes.webp" alt=""></picture><h3>Como preparar e guardar</h3><p>Veja o passo a passo, quanto rende cada receita e como guardar o tempero depois de pronto. Se quiser produzir para vender, o rendimento ajuda a planejar as porções.</p></article>
 </div></section>
 <section class="bonus"><div class="wrap">
 <strong class="faixa">EXCLUSIVOS DO PACOTE PREMIUM</strong><h2>Leve mais 65 receitas e 2 guias com o Pacote Premium</h2>
 <div class="colecao">
-<article><img class="capa" loading="lazy" width="480" height="678" src="assets/bonus-01.webp" alt="">
+<article><img class="capa" loading="lazy" width="480" height="678" decoding="async" fetchpriority="low" src="assets/otimizadas/bonus-01-440-8f41e53145.webp" alt="">
 <h3>Bônus 01 • Guia de Combinação de Ervas e Especiarias</h3><p>Descubra quais ervas e especiarias combinam com o alimento que você vai preparar.</p></article>
-<article><img class="capa" loading="lazy" width="480" height="678" src="assets/bonus-02.webp" alt="">
+<article><img class="capa" loading="lazy" width="480" height="678" decoding="async" fetchpriority="low" src="assets/otimizadas/bonus-02-440-610090e0e7.webp" alt="">
 <h3>Bônus 02 • 20 Receitas de Marinadas Caseiras</h3><p>Varie o tempero de carnes, aves e peixes antes de levar à panela, ao forno ou à grelha.</p></article>
-<article><img class="capa" loading="lazy" width="480" height="678" src="assets/bonus-03.webp" alt="">
+<article><img class="capa" loading="lazy" width="480" height="678" decoding="async" fetchpriority="low" src="assets/otimizadas/bonus-03-440-f3056d879f.webp" alt="">
 <h3>Bônus 03 • 25 Receitas de Molhos Caseiros</h3><p>Dê um toque especial à salada, ao sanduíche ou à carne do almoço.</p></article>
-<article><img class="capa" loading="lazy" width="480" height="678" src="assets/bonus-04.webp" alt="">
+<article><img class="capa" loading="lazy" width="480" height="678" decoding="async" fetchpriority="low" src="assets/otimizadas/bonus-04-440-44463f127c.webp" alt="">
 <h3>Bônus 04 • 20 Temperos Especiais para Churrasco</h3><p>Escolha a mistura de acordo com o corte que vai para a brasa.</p></article>
-<article><img class="capa" loading="lazy" width="480" height="678" src="assets/bonus-05.webp" alt="">
+<article><img class="capa" loading="lazy" width="480" height="678" decoding="async" fetchpriority="low" src="assets/otimizadas/bonus-05-440-09013923a3.webp" alt="">
 <h3>Bônus 05 • Guia de Armazenamento e Conservação de Temperos</h3><p>Veja que recipiente usar, onde guardar e quando refrigerar seus temperos.</p></article>
 </div></div></section>
 <section class="wrap"><h2>Como vou receber o manual?</h2><div class="grid passos">
@@ -105,7 +256,7 @@
 <a class="cta" href="https://checkout.wiven.com.br/checkout/cmy63f3d9ky4y01pq8bg5p2na?offer=DLAFV21&amp;code=direct">QUERO AS 50 RECEITAS POR R$ 10,00</a>
 </article><article class="premium">
 <strong class="selo">MANUAL + 5 BÔNUS</strong>
-<img class="kit" loading="lazy" width="1200" height="950" src="assets/kit-premium.webp" alt="Manual dos Temperos Caseiros com os cinco bônus do Pacote Premium">
+<img class="kit" loading="lazy" width="1200" height="950" src="assets/otimizadas/kit-premium-800-5b62c9bea6.webp" alt="Manual dos Temperos Caseiros com os cinco bônus do Pacote Premium">
 <h3>Pacote Premium</h3><ul><li>Manual digital completo com as 50 receitas ilustradas do Pacote Básico</li>
 <li><span><b>Bônus 01</b> • Guia de Combinação de Ervas e Especiarias</span></li>
 <li><span><b>Bônus 02</b> • 20 receitas de marinadas caseiras</span></li>
@@ -143,5 +294,5 @@
 <details><summary>Tenho garantia se eu não ficar satisfeito?</summary><p>Sim. A partir da compra, você tem até 7 dias para solicitar o reembolso do Pacote Básico ou até 30 dias para o Pacote Premium.</p></details>
 </section>
 </main><footer>Manual dos Temperos Caseiros</footer>
-<dialog aria-label="Página ampliada"><form method="dialog"><button type="button" class="zoom">Ampliar +</button><button>Fechar ×</button></form><div class="leitura"><img alt=""></div></dialog>
+<dialog aria-label="Página ampliada"><form method="dialog"><button type="button" class="zoom">Ampliar +</button><button>Fechar ×</button></form><div class="leitura"><img width="1440" height="2160" alt=""></div></dialog>
 </body></html>
