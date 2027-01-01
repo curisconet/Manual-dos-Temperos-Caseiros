@@ -113,8 +113,9 @@ header time:not(:empty)::before{content:" • "}
 .amostras{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;border-radius:12px;box-shadow:0 6px 22px #24311826}
 .amostras::-webkit-scrollbar{display:none}
 .amostras button{padding:0;border:0;flex:0 0 100%;min-width:0;scroll-snap-align:start;cursor:zoom-in;background:var(--creme)}
+.amostras img[data-src]{visibility:hidden}
 .amostras button:focus-visible{outline-offset:-5px}
-.amostras img{height:auto}
+.amostras img{height:auto;aspect-ratio:2/3}
 .controles,.pontos,dialog form{display:flex;align-items:center;justify-content:center}
 .controles{margin-top:14px;gap:8px}
 .controles button,dialog button{border:none;cursor:pointer;background:var(--verde);color:white;border-radius:50%;width:48px;height:48px;font:36px/1 Arial;padding:0 0 5px}
@@ -144,14 +145,10 @@ dialog button{font:bold 18px Arial;width:auto;border-radius:10px;padding:0 14px}
 .selos img{width:min(100%,144px);margin-bottom:10px}
 
 #depoimentos{background:#eff1e4}
-.relatos{gap:22px;text-align:left}
-.relatos article{padding:clamp(20px,2vw,28px);background:white;border:1px solid #dce1cf;border-radius:20px;box-shadow:0 6px 16px #3048270c}
-.pessoa{display:flex;align-items:center;gap:14px;color:#53564a}
-.pessoa img{width:72px;height:72px;border-radius:50%;object-fit:cover}
-.pessoa h3{font-size:24px;margin-bottom:3px}
-.estrelas{color:#be7000;letter-spacing:3px;font-size:23px;line-height:1.2;margin:18px 0 10px}
-.relatos blockquote{margin:0;text-wrap:pretty}
-@media(max-width:370px){.pessoa img{width:56px;height:56px}.pessoa h3{font-size:21px}.pessoa{gap:10px}}
+#depoimentos .wrap{padding:48px 0 32px}
+#depoimentos .galeria{max-width:360px}
+#depoimentos .amostras img{aspect-ratio:941/1672}
+#depoimentos h2{max-width:820px;margin:auto}
 </style>
 <script defer src="pagina.js"></script>
 <!-- UTMify: pixel -->
@@ -226,22 +223,21 @@ dialog button{font:bold 18px Arial;width:auto;border-radius:10px;padding:0 14px}
 <section id="depoimentos" aria-labelledby="titulo-depoimentos">
 <div class="wrap">
 <h2 id="titulo-depoimentos">O que dizem os leitores do <em>Manual dos Temperos Caseiros</em></h2>
-<div class="grid relatos">
-<article>
-<div class="pessoa"><img loading="lazy" width="72" height="72" src="assets/cliente-ana.webp" alt=""><div><h3>Ana Paula</h3>São Paulo (SP)</div></div>
-<div class="estrelas" role="img" aria-label="5 de 5 estrelas">★★★★★</div>
-<blockquote>“Eu temperava tudo no olho e vivia errando. Com o manual, aprendi as medidas certas e a comida ficou muito mais saborosa. As receitas são simples e dá pra seguir pelo celular tranquilamente.”</blockquote>
-</article>
-<article>
-<div class="pessoa"><img loading="lazy" width="72" height="72" src="assets/cliente-marcos.webp" alt=""><div><h3>Marcos Vinícius</h3>Minas Gerais (MG)</div></div>
-<div class="estrelas" role="img" aria-label="5 de 5 estrelas">★★★★★</div>
-<blockquote>“Comecei a fazer os temperos para vender e o manual me ajudou demais: rendimento, conservação e passo a passo bem explicados. Já diversifiquei com as marinadas e os molhos dos bônus.”</blockquote>
-</article>
-<article>
-<div class="pessoa"><img loading="lazy" width="72" height="72" src="assets/cliente-juliana.webp" alt=""><div><h3>Juliana Ferreira</h3>Paraná (PR)</div></div>
-<div class="estrelas" role="img" aria-label="5 de 5 estrelas">★★★★★</div>
-<blockquote>“Baixei o material e em minutos já estava testando a receita de alho com alecrim. Ficou incrível […] O guia de conservação é muito útil pra quem nunca fez tempero caseiro.”</blockquote>
-</article>
+<p>Deslize para ver os relatos e toque para ampliar.</p>
+<div class="galeria" data-item="depoimento">
+<div class="amostras">
+<button aria-label="Ampliar depoimento 1 de 5 — Patrícia Lopes sobre conservação e limão com cheiro-verde" aria-haspopup="dialog"><img loading="lazy" decoding="async" fetchpriority="low" width="660" height="1173" data-original="assets/otimizadas/dp01-941-77c7a39e62.webp" src="assets/otimizadas/dp01-660-b0474cb058.webp" alt="Patrícia Lopes sobre conservação e limão com cheiro-verde"></button>
+<button aria-label="Ampliar depoimento 2 de 5 — Dona Marlene sobre páprica com orégano" aria-haspopup="dialog"><img loading="lazy" decoding="async" fetchpriority="low" width="660" height="1173" data-original="assets/otimizadas/dp02-941-ba82acdef2.webp" data-src="assets/otimizadas/dp02-660-e850edf793.webp" alt="Dona Marlene sobre páprica com orégano"></button>
+<button aria-label="Ampliar depoimento 3 de 5 — Rafael Mendes sobre o preparo de alho com alecrim" aria-haspopup="dialog"><img loading="lazy" decoding="async" fetchpriority="low" width="660" height="1173" data-original="assets/otimizadas/dp03-941-78077b5a4e.webp" data-src="assets/otimizadas/dp03-660-4245c417fb.webp" alt="Rafael Mendes sobre o preparo de alho com alecrim"></button>
+<button aria-label="Ampliar depoimento 4 de 5 — Juliana Reis sobre a venda de temperos" aria-haspopup="dialog"><img loading="lazy" decoding="async" fetchpriority="low" width="660" height="1173" data-original="assets/otimizadas/dp04-941-cd823bdced.webp" data-src="assets/otimizadas/dp04-660-3bea62979f.webp" alt="Juliana Reis sobre a venda de temperos"></button>
+<button aria-label="Ampliar depoimento 5 de 5 — Cláudia Souza sobre preparar temperos em casa" aria-haspopup="dialog"><img loading="lazy" decoding="async" fetchpriority="low" width="660" height="1173" data-original="assets/otimizadas/dp05-941-7203f2b3ab.webp" data-src="assets/otimizadas/dp05-660-16b63dac07.webp" alt="Cláudia Souza sobre preparar temperos em casa"></button>
+</div>
+<div class="controles">
+<button aria-label="Depoimento anterior" class="anterior">‹</button>
+<div class="pontos"></div>
+<button aria-label="Próximo depoimento" class="proxima">›</button>
+</div>
+<output class="leitor"></output>
 </div></div></section>
 <section id="planos"><div class="wrap"><h2>Escolha seu Manual dos Temperos Caseiros</h2>
 <div class="oferta"><article class="basico">

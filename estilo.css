@@ -134,11 +134,7 @@ dialog button{font:bold 18px Arial;width:auto;border-radius:10px;padding:0 14px}
 .selos img{width:min(100%,144px);margin-bottom:10px}
 
 #depoimentos{background:#eff1e4}
-.relatos{gap:22px;text-align:left}
-.relatos article{padding:clamp(20px,2vw,28px);background:white;border:1px solid #dce1cf;border-radius:20px;box-shadow:0 6px 16px #3048270c}
-.pessoa{display:flex;align-items:center;gap:14px;color:#53564a}
-.pessoa img{width:72px;height:72px;border-radius:50%;object-fit:cover}
-.pessoa h3{font-size:24px;margin-bottom:3px}
-.estrelas{color:#be7000;letter-spacing:3px;font-size:23px;line-height:1.2;margin:18px 0 10px}
-.relatos blockquote{margin:0;text-wrap:pretty}
-@media(max-width:370px){.pessoa img{width:56px;height:56px}.pessoa h3{font-size:21px}.pessoa{gap:10px}}
+#depoimentos .wrap{padding:48px 0 32px}
+#depoimentos .galeria{max-width:360px}
+#depoimentos .amostras img{aspect-ratio:941/1672}
+#depoimentos h2{max-width:820px;margin:auto}
